@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="utf-8">
+  <title>üye kayit formu</title>
+</head>
+
+
+<body>
+
+    <form action="kayit.php" name="kayit" method="get">
+
+        <table>
+            <tr><td>AD SOYAD</td> <td><input type="text" name="adsoyad" id="idadsoyad" required placeholder="ad soyad girinn"></td></tr>
+            <br>
+            <tr><td>EMAİL</td> <td><input type="email" name="email" id="idemail" required placeholder="email g,r,n"></td></tr>
+            <br>
+            <tr><td>öneri </td> <td><textarea name="öneri" required placeholder="öneri veya şikayet girin" cols="8" rows="8"></textarea></td></tr>
+
+            
+        </table>
+        <input type="submit" value="gönder">
+        
+        <input type="reset" value="temizleme">
+    </form>
+    
+</body>
+</html>
